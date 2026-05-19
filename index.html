@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vereda La Judea</title>
+  <!-- Aquí enlazamos el CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Vereda La Judea Santa barbara (Antioquia) Aqui el mango es nuestro fruto insignia</h1>
+  </header>
+
+  <main>
+    <section id="vista-inicio" class="vista activa">
+      <h2>BIENVENIDOS A NUESTRO SITIO WEB</h2>
+      <p>En nuestra vereda el MANGO es mas que una fruta, es parte de la vida diaria. cuando llega la coosecha el aire se llena de su aroma dulce y todos se preparan para aprovecharlo,en los dias caluros te refrescamos con delicoso jugo de mango, nuestras mermeladas tienen un sabor indescriptible, y nuestos postres que endulzan tu vida. Aqui el mango alzanza hasta para compratir con el vecino, venderlo en el mercado y hasta para trasnformarlo en productos artesanales que muestaran el rabajo y carño de nuestra gente. cada mango lo cultivamos con el esfuerzo y el orgullo del campo, asi que lo que te ofrecemos es natural y hecho con amor y tradicion.</p>
+
+      <div class="button-container">
+          <button class="btn btn-noticias" onclick="mostrarVista('vista-noticias')">Noticias de nuestra vereda</button>
+        <button class="btn btn-productos" onclick="mostrarVista('vista-productos')">Productos derivados</button>
+        <button class="btn btn-formulario" onclick="mostrarVista('vista-formulario')">Formulario</button>
+        <button class="btn btn-ia" onclick="mostrarVista('vista-ia')">Asistente IA</button>
+      </div>
+    </section>
+<section id="vista-noticias" class="vista" style="display:none;">
+  <h2>Noticias de nuestra vereda</h2>
+  <div class="noticias-container">
+    <div class="noticia">
+      <img src="img/recoleccion.png" alt="Cosecha de mango en la vereda">
+      <h3>Inicio de la cosecha del mango</h3>
+      <p>Los campesinos de La Judea iniciaron la cosecha del mango criollo, destacando la calidad y sabor de nuestros frutos.</p>
+    </div>
+
+    <div class="noticia">
+      <img src="img/feria.png" alt="Feria agropecuaria local">
+      <h3>Feria agropecuaria 2026</h3>
+      <p>La comunidad se prepara para la feria anual donde se exhibirán productos artesanales y derivados del campo.</p>
+    </div>
+
+    <div class="noticia">
+      <img src="img/reforestacion.png" alt="Reforestación en la vereda">
+      <h3>Proyecto de reforestación</h3>
+      <p>Se sembraron nuevos árboles frutales para fortalecer la biodiversidad y el cuidado del medio ambiente.</p>
+    </div>
+  </div>
+
+  <button class="btn" onclick="mostrarVista('vista-inicio')">Volver al inicio</button>
+</section>
+
+
+    <section id="vista-productos" class="vista" style="display:none;">
+      <h2>Productos derivados</h2>
+      <div class="galeria">
+        <div class="tarjeta"><img src="img/jugo.png"><p>🍹 Jugo de mango artesanal</p></div>
+        <div class="tarjeta"><img src="img/mermelada.png"><p>🥭 Mermelada de mango artesanal</p></div>
+        <div class="tarjeta"><img src="img/postre.png"><p>🍰 Postre de mango artesanal</p></div>
+      </div>
+      <button class="btn" onclick="mostrarVista('vista-inicio')">Volver al inicio</button>
+    </section>
+
+<section id="vista-formulario" class="vista" style="display:none;">
+  <h2>Formulario de contacto</h2>
+  <form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo" required>
+    <input type="tel" placeholder="Teléfono" required>
+    <textarea placeholder="Mensaje" required></textarea>
+    <button type="submit" class="btn btn-formulario">Enviar</button>
+  </form>
+  <button class="btn" onclick="mostrarVista('vista-inicio')">Volver al inicio</button>
+</section>
+
+<section id="vista-ia" class="vista" style="display:none;">
+  <h2>Asistente IA del Mango</h2>
+
+  <div id="chat-container">
+    <div id="chat-box"></div>
+
+    <input
+      type="text"
+      id="user-input"
+      placeholder="Escribe tu pregunta sobre el mango..."
+    >
+
+    <button id="send-btn">Enviar</button>
+  </div>
+
+  <button class="btn" onclick="mostrarVista('vista-inicio')">
+    Volver al inicio
+  </button>
+</section>
+
+<script>
+  function mostrarVista(id) {
+    document.querySelectorAll('.vista').forEach(v => v.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+  }
+</script>
+
+<script src="script.js"></script>
+```
+
+<script>
+alert("HTML funcionando");
+</script>
+```
+<script src="./script.js"></script>
+```
+
+</body>
+</html>
+
+
